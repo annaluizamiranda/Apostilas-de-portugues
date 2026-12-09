@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MODELO — Como escrever as seções da apostila</title>
+<link rel="stylesheet" href="apostila.css">
+</head>
+<body>
+<div class="livro">
+
+<!-- =====================================================================
+     MODELO DE SEÇÃO — leia tudo antes de escrever a sua seção.
+     Este arquivo NÃO entra na apostila final (é apenas referência).
+     ===================================================================== -->
+
+<header class="sec-topo">
+  <div class="sec-num">Módulo 1 · Seção modelo</div>
+  <h1>Título da matéria aqui</h1>
+  <div class="sec-sub">Frase curta dizendo o que o estudante vai aprender nesta seção (2 linhas, no máximo).</div>
+  <div class="sec-etapas">
+    <span class="etapa-tag">Etapa 1</span>
+    <span class="etapa-tag">Etapa 2</span>
+    <span class="etapa-tag">Etapa 3</span>
+    <span class="cod">EM13LP01</span>
+    <span class="cod">EM13LP02</span>
+  </div>
+</header>
+
+<!-- 1) ABERTURA ---------------------------------------------------------- -->
+<p class="lead">Parágrafo de abertura: por que este assunto cai em prova, onde ele aparece no ENEM e
+o que você será capaz de fazer ao final da seção.</p>
+
+<div class="kws">
+  <span class="kw">palavra-chave 1</span>
+  <span class="kw">palavra-chave 2</span>
+  <span class="kw">palavra-chave 3</span>
+</div>
+
+<!-- 2) TÓPICOS DE TEORIA ------------------------------------------------- -->
+<h2>1. Primeiro bloco de teoria</h2>
+
+<p>Texto corrido em linguagem simples. <span class="termo">Termo técnico</span> deve ser
+<strong>explicado imediatamente</strong> na mesma frase ou na frase seguinte — nunca deixe
+o termo sem definição.</p>
+
+<div class="box def">
+  <div class="bt">Definição</div>
+  <p><strong>Conceito:</strong> explique em 2 ou 3 frases, com palavras do dia a dia.</p>
+</div>
+
+<h3>1.1 Subtópico</h3>
+<p>Explicação detalhada, com exemplos dentro do parágrafo.</p>
+
+<div class="box exemplo">
+  <div class="bt">Exemplo resolvido</div>
+  <p><strong>Situação:</strong> ...</p>
+  <ol class="passos">
+    <li><b class="ps-t">Passo 1</b> O que fazer.</li>
+    <li><b class="ps-t">Passo 2</b> O que fazer.</li>
+    <li><b class="ps-t">Passo 3</b> Resultado.</li>
+  </ol>
+</div>
+
+<div class="box dica">
+  <div class="bt">Macete para decorar</div>
+  <p>Um truque de memória, analogia com o cotidiano ou sigla.</p>
+</div>
+
+<div class="box erro">
+  <div class="bt">Erro comum em prova</div>
+  <p>O que a maioria dos candidatos erra e como não cair nessa.</p>
+</div>
+
+<div class="box atencao">
+  <div class="bt">Atenção</div>
+  <p>Cuidado importante, pegadinha de ENEM ou exceção.</p>
+</div>
+
+<!-- 3) RECURSOS VISUAIS (obrigatórios em toda seção) --------------------- -->
+<h2>2. Recursos visuais</h2>
+
+<!-- Mapa mental hierárquico: use 1 nível raiz + 3 a 6 ramos + folhas -->
+<h3>2.1 Mapa mental da seção</h3>
+<ul class="mm">
+  <li><span class="no raiz">TEMA CENTRAL</span>
+    <ul>
+      <li><span class="no">Ramo 1</span>
+        <ul>
+          <li><span class="folha"><b>Item:</b> explicação de 6 a 12 palavras</span></li>
+          <li><span class="folha"><b>Item:</b> explicação curta</span></li>
+        </ul>
+      </li>
+      <li><span class="no">Ramo 2</span>
+        <ul>
+          <li><span class="folha"><b>Item:</b> explicação curta</span></li>
+        </ul>
+      </li>
+    </ul>
+  </li>
+</ul>
+<p class="mm-legenda">Como usar este mapa: ...</p>
+
+<!-- Tabela comparativa -->
+<h3>2.2 Tabela comparativa</h3>
+<table class="tabela">
+  <caption>Comparação entre A e B</caption>
+  <thead>
+    <tr><th style="width:22%">Critério</th><th>A</th><th>B</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Definição</strong></td><td>...</td><td>...</td></tr>
+    <tr><td><strong>Exemplo</strong></td><td>...</td><td>...</td></tr>
+    <tr class="destaque-linha"><td><strong>Cai em prova?</strong></td><td>...</td><td>...</td></tr>
+  </tbody>
+</table>
+
+<!-- Fluxograma: .fluxo (horizontal) ou .fluxo-v (vertical) -->
+<h3>2.3 Fluxograma</h3>
+<div class="fluxo">
+  <div class="f"><b>Passo 1</b> Descrição curta</div>
+  <div class="seta">➜</div>
+  <div class="f"><b>Passo 2</b> Descrição curta</div>
+  <div class="seta">➜</div>
+  <div class="f"><b>Passo 3</b> Descrição curta</div>
+</div>
+
+<!-- Linha do tempo (use só quando fizer sentido: história da língua, etc.) -->
+<ul class="linha-tempo">
+  <li><span class="ano">Período</span><br><strong>Título</strong> — explicação.</li>
+  <li><span class="ano">Período</span><br><strong>Título</strong> — explicação.</li>
+</ul>
+
+<!-- Quadro de referência rápida (substitui o "quadro de fórmulas") -->
+<div class="quadro">
+  <div class="bt">Quadro de referência rápida</div>
+  <ul class="mono">
+    <li>Regra 1 → exemplo</li>
+    <li>Regra 2 → exemplo</li>
+  </ul>
+</div>
+
+<!-- 4) EXEMPLOS DE TEXTO PARA INTERPRETAÇÃO -------------------------------- -->
+<div class="texto-base">
+  <div class="tb-titulo">Texto para interpretação</div>
+  <p>Citação ou trecho de texto autoral, jornalístico ou publicitário (5 a 12 linhas).</p>
+  <div class="tb-fonte">Autor, obra/veículo, ano</div>
+</div>
+
+<!-- 5) FECHAMENTO DO TÓPICO ---------------------------------------------- -->
+<div class="box resumo">
+  <div class="bt">Resumo do tópico</div>
+  <ul>
+    <li>Idea 1 em uma linha.</li>
+    <li>Idea 2 em uma linha.</li>
+    <li>Idea 3 em uma linha.</li>
+  </ul>
+</div>
+
+<div class="box glossario">
+  <div class="bt">Glossário rápido da seção</div>
+  <ul class="glossario">
+    <li><b>Termo:</b> definição de uma linha.</li>
+    <li><b>Termo:</b> definição de uma linha.</li>
+  </ul>
+</div>
+
+<!-- 6) ATIVIDADES (obrigatório) ------------------------------------------- -->
+<div class="quebra"></div>
+<div class="ativ-cab">
+  <h2>Atividades — Módulo X</h2>
+  <p>Questões no estilo ENEM divididas por nível. Responda antes de conferir o gabarito.</p>
+</div>
+<div class="ativ-corpo">
+
+  <div class="q nivel-facil">
+    <div class="q-cab">
+      <span class="q-num">1</span>
+      <span class="q-tag">Múltipla escolha</span>
+      <span class="q-nivel">Fácil</span>
+    </div>
+    <p class="q-enun">Enunciado da questão.</p>
+    <ol class="alt-list">
+      <li>Alternativa A</li>
+      <li>Alternativa B</li>
+      <li>alternativa C</li>
+      <li>alternativa D</li>
+      <li>alternativa E</li>
+    </ol>
+  </div>
+
+  <div class="q nivel-medio">
+    <div class="q-cab">
+      <span class="q-num">2</span>
+      <span class="q-tag">Verdadeiro ou falso</span>
+      <span class="q-nivel">Médio</span>
+    </div>
+    <p class="q-enun">Enunciado.</p>
+    <table class="vf">
+      <thead><tr><th>Afirmação</th><th class="vf-alt">V ou F</th></tr></thead>
+      <tbody>
+        <tr><td>Item 1</td><td class="vf-alt">___</td></tr>
+        <tr><td>Item 2</td><td class="vf-alt">___</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="q nivel-dificil">
+    <div class="q-cab">
+      <span class="q-num">3</span>
+      <span class="q-tag">Discursiva · Interpretação</span>
+      <span class="q-nivel">Difícil</span>
+    </div>
+    <p class="q-enun">Pergunta aberta. Peça sempre uma justificativa com base no texto.</p>
+    <span class="linha-resposta"></span>
+    <span class="linha-resposta"></span>
+    <span class="linha-resposta"></span>
+  </div>
+
+</div>
+
+<!-- 7) GABARITO COMENTADO (obrigatório, depois de TODAS as questões) ------ -->
+<div class="gab">
+  <h2>Gabarito comentado — Módulo X</h2>
+
+  <div class="gab-item">
+    <span class="g-resp">Questão 1 — Letra B</span>
+    <span class="g-coment"><b>Por quê?</b> Explique por que as outras alternativas estão erradas.</span>
+  </div>
+
+  <div class="gab-item">
+    <span class="g-resp">Questão 2 — V, F, V</span>
+    <span class="g-coment"><b>Por quê?</b> Justifique cada item.</span>
+  </div>
+
+  <div class="gab-disc">
+    <span class="g-resp">Questão 3 — Resposta modelo</span>
+    <div class="modelo">Escreva uma resposta de 4 a 6 linhas que o aluno poderia usar.</div>
+    <div class="pontos"><strong>Pontuação sugerida:</strong> 2 pontos pela identificação + 2 pela justificativa com exemplo do texto.</div>
+  </div>
+</div>
+
+<div class="aviso">
+  Próximo passo: feche a seção e siga para o módulo seguinte. Todo o conteúdo desta apostila
+  foi organizado a partir das habilidades de Língua Portuguesa da BNCC (códigos EM13LP),
+  nas Etapas 1, 2 e 3 do Ensino Médio.
+</div>
+
+</div>
+</body>
+</html>
